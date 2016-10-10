@@ -1,11 +1,13 @@
-# Sop-manager-system
-## Bussines requirements:
-### For shop manager:
-1. Posibility to add\delete new employee.
-2. Posibility to management  with products .
-3. Posibility to control product realization. 
-### For shop seller:
-1. Possibility to arrange the purchase.
-2. Posibility to return product that was be bought. 
-3. Posibiliti review the purchases chousen day.  
+#Sop-manager-system
+
+##Bussines requirements:
+1. For shop manager:
+ * Posibility to add\delete new employee.
+ * Posibility to management  with products .
+ * Posibility to control product realization.
+2. For shop seller:
+ * Possibility to arrange the purchase.
+ * Posibility to return product that was be bought. 
+ * Posibiliti review the purchases chousen day.  
+
 ## Application features: 
