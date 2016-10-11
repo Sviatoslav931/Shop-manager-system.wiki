@@ -1,13 +1,27 @@
-#Sop-manager-system
+# Sop-manage
+This program is designed for efficient management of store.
 
-##Bussines requirements:
+# Frameworks/Tools to be used:
+* MS Visual Studio 2015
+* .NET framework 4.5.2
+* MS SQL Server 2014 Express
+* MS SQL Management Studio 2014
+* ADO.NET
+* WinForms
+
+# Bussines requirements:
 1. For shop manager:
- * Posibility to add\delete new employee.
- * Posibility to management  with products .
+ * Efficient control workers.
+ * Supply chain management.
  * Posibility to control product realization.
+ * Sort products by category and subcategory.
 2. For shop seller:
- * Possibility to arrange the purchase.
- * Posibility to return product that was be bought. 
- * Posibiliti review the purchases chousen day.  
+ * It easy order processing.
+ * Making return product. 
 
-## Application features: 
+# Application features: 
+ * Distribution of products by category and subcategory.
+ * Two different modes. For manager and for seller.
+ * It is possible to return to customers within 14 days.
+ * The ability to view sales in a given time interval.
+ * View a list of products that are most popular.
