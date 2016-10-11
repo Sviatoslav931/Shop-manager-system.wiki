@@ -21,7 +21,7 @@ This program is designed for efficient management of store.
 
 # Application features: 
  * Distribution of products by category and subcategory.
- * Two different modes. For manager and for seller.
+ * Two different modes for manager and for seller.
  * It is possible to return to customers within 14 days.
  * The ability to view sales in a given time interval.
  * View a list of products that are most popular.
