@@ -25,3 +25,5 @@ This program is designed for efficient management of store.
  * It is possible to return to customers within 14 days.
  * The ability to view sales in a given time interval.
  * View a list of products that are most popular.
+
+# Repository class diagram:
