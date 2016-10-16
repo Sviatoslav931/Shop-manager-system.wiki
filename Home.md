@@ -27,3 +27,4 @@ This program is designed for efficient management of store.
  * View a list of products that are most popular.
 
 # Repository class diagram:
+![Repository class diagram](https://github.com/Sviatoslav931/Shop-manager-system/blob/master/ClassDiagrramRepository.png)
